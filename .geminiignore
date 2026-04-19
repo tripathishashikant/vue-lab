@@ -1,0 +1,18 @@
+# Build and dependency output
+dist/
+node_modules/
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Gemini CLI temp and logs
+.gemini/tmp/
+
+# Large static design references
+public/designs/*.png
+
+# Generated coverage
+coverage/

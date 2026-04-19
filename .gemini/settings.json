@@ -1,0 +1,23 @@
+{
+  "model": {
+    "name": "gemini-3-pro-preview",
+    "temperature": 0.2,
+    "topP": 0.95
+  },
+  "general": {
+    "defaultApprovalMode": "auto_edit",
+    "experimentalAdkAgentSessionNoninteractiveEnabled": true
+  },
+  "security": {
+    "enablePermanentToolApproval": true,
+    "autoAddToPolicyByDefault": true,
+    "enableConseca": true
+  },
+  "tools": {
+    "sandboxNetworkAccess": true
+  },
+  "project": {
+    "name": "VueLab",
+    "description": "Autonomous AI-assisted Vue learning workspace with routed lessons, shared UI, and quality hooks"
+  }
+}

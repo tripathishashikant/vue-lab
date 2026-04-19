@@ -1,0 +1,35 @@
+.l-shell {
+  min-height: 100vh;
+}
+
+.l-shell__body {
+  display: grid;
+  grid-template-columns: 28rem minmax(0, 1fr);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) var(--space-4);
+  gap: var(--space-4);
+}
+
+.l-shell__content {
+  min-width: 0;
+}
+
+.l-shell__overlay {
+  display: none;
+}
+
+@media (max-width: 95rem) {
+  .l-shell__body {
+    grid-template-columns: 1fr;
+  }
+
+  .l-shell__overlay {
+    display: block;
+    position: fixed;
+    inset: 8rem 0 0;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(0.4rem);
+    z-index: 10;
+  }
+}

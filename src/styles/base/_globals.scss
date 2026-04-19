@@ -1,0 +1,59 @@
+html {
+  font-size: var(--font-size-root);
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-family-sans);
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top, rgba(66, 184, 131, 0.08), transparent 36%),
+    linear-gradient(180deg, #0f172a 0%, #111827 48%, #0f172a 100%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.65), transparent);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-heading);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(3.6rem, 4vw, 5.8rem);
+}
+
+h2 {
+  font-size: clamp(2.2rem, 2.4vw, 3rem);
+}
+
+h3 {
+  font-size: 2.1rem;
+}
+
+p {
+  color: var(--color-text-muted);
+}
+
+code,
+pre {
+  font-family: var(--font-family-mono);
+}

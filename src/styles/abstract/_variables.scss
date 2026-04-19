@@ -1,0 +1,43 @@
+:root {
+  --font-size-root: 62.5%;
+  --font-family-sans: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'Cascadia Code', 'Fira Code', monospace;
+
+  --color-bg: #111827;
+  --color-bg-elevated: #182133;
+  --color-surface: #1f2937;
+  --color-surface-strong: #243046;
+  --color-surface-soft: #2a364d;
+  --color-border: rgba(148, 163, 184, 0.16);
+  --color-border-strong: rgba(148, 163, 184, 0.28);
+  --color-text: #e5e7eb;
+  --color-text-muted: #9ca3af;
+  --color-heading: #f8fafc;
+  --color-primary: #42b883;
+  --color-primary-strong: #33a06f;
+  --color-primary-soft: rgba(66, 184, 131, 0.14);
+  --color-accent: #35495e;
+  --color-accent-soft: rgba(53, 73, 94, 0.44);
+  --color-info: #60a5fa;
+  --color-success: #42b883;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+  --shadow-soft: 0 2.4rem 5rem rgba(3, 8, 20, 0.35);
+  --radius-sm: 1rem;
+  --radius-md: 1.6rem;
+  --radius-lg: 2.4rem;
+  --space-1: 0.8rem;
+  --space-2: 1.2rem;
+  --space-3: 1.6rem;
+  --space-4: 2rem;
+  --space-5: 2.4rem;
+  --space-6: 3.2rem;
+  --space-7: 4rem;
+  --space-8: 6.4rem;
+  --space-9: 9.6rem;
+  --container-max: 144rem;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
