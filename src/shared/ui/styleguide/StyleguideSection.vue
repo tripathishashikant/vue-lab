@@ -15,3 +15,21 @@ defineProps({
     </div>
   </section>
 </template>
+
+<style lang="scss" scoped>
+.c-styleguide-section {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-4);
+}
+
+.c-styleguide-section__title {
+  margin-bottom: var(--space-3);
+}
+
+.c-styleguide-section__body {
+  display: grid;
+  gap: var(--space-3);
+}
+</style>

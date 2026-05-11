@@ -63,3 +63,52 @@ onBeforeUnmount(() => {
     </div>
   </Teleport>
 </template>
+
+<style lang="scss" scoped>
+.c-modal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 40;
+}
+
+.c-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.c-modal__dialog {
+  position: relative;
+  width: min(56rem, calc(100vw - 3.2rem));
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(
+    180deg,
+    rgba(31, 41, 55, 0.98),
+    rgba(17, 24, 39, 0.98)
+  );
+  padding: var(--space-4);
+  box-shadow: var(--shadow-soft);
+}
+
+.c-modal__header,
+.c-modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.c-modal__body {
+  margin: var(--space-4) 0;
+}
+
+.c-modal__close {
+  border: 0;
+  background: transparent;
+  color: var(--color-heading);
+  cursor: pointer;
+}
+</style>

@@ -31,3 +31,23 @@ defineProps({
     </table>
   </div>
 </template>
+
+<style lang="scss" scoped>
+.c-table {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 1.4rem;
+}
+
+.c-table__element {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.c-table th,
+.c-table td {
+  padding: 1.2rem 1.4rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+</style>

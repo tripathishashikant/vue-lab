@@ -22,3 +22,17 @@ defineProps({
     </template>
   </nav>
 </template>
+
+<style lang="scss" scoped>
+.c-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  color: var(--color-text-muted);
+}
+
+.c-breadcrumb__link {
+  color: var(--color-text);
+}
+</style>

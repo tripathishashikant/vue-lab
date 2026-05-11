@@ -26,3 +26,32 @@ defineEmits(['close'])
     </button>
   </div>
 </template>
+
+<style lang="scss" scoped>
+.c-alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: 1.4rem;
+  border: 1px solid var(--color-border);
+}
+
+.c-alert--success {
+  background: rgba(66, 184, 131, 0.12);
+}
+
+.c-alert__title {
+  display: block;
+  margin-bottom: 0.6rem;
+  color: var(--color-heading);
+}
+
+.c-alert__close {
+  border: 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+</style>
